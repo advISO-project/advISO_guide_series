@@ -229,3 +229,6 @@ a.gs-pillar:hover { background-color:var(--t); }
   .gs-pr { grid-template-columns:1fr; } .gs-pr-h { display:none; }
   .gs-pillars { grid-template-columns:1fr; }
 }
+
+.rst-content .gs-chips a.gs-chip-soon { border-style:dashed; color:#6B7280 !important; }
+.gs-chip-soon small { font-weight:400; }

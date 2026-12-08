@@ -41,8 +41,8 @@ ISO 15189 as a temple. Risk management is the foundation, four pillars hold up a
   <a href="https://adviso-validation-guide.readthedocs.io/" style="--b:#6EADFE;--d:#3164A3;--t:#EDF6FF">Validation Guide</a>
   <a href="https://adviso-audit-guide.readthedocs.io/" style="--b:#D7A035;--d:#855A00;--t:#FCF4E8">Audit Guide</a>
   <a href="https://adviso-glossary.readthedocs.io/" style="--b:#C592EA;--d:#774E94;--t:#F9F2FF">Glossary of Terms</a>
+  <a class="gs-chip-soon" href="pages/guides.html#good-coding-practice" style="--b:#00C3CC;--d:#00767D;--t:#E8F9FA">Good Coding Practice <small>(coming soon)</small></a>
 </div>
-<a class="gs-under" href="pages/guides.html#good-coding-practice" style="--b:#00C3CC;--d:#00767D;--t:#E8F9FA"><span class="gs-under-tag">Coming soon</span><b>Good Coding Practice</b><span>Writing and maintaining the bioinformatics code that every pillar relies on.</span></a>
 ```
 
 ## Mind the bioinformatics gap
