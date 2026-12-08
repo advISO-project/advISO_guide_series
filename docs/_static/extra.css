@@ -233,7 +233,7 @@ a.gs-pillar:hover { background-color:var(--t); }
 .rst-content .gs-chips a.gs-chip-soon { border-style:dashed; color:#6B7280 !important; }
 .gs-chip-soon small { font-weight:400; }
 
-/* ---- Worked example intro card (same pattern as the "In Exemplar sequencing" boxes in each guide) ---- */
+/* ---- Worked example intro card (same pattern as the "Pathogen Exemplar" boxes in each guide) ---- */
 .gs-csx { background:#fff; border:1px solid #DCE5F0; border-radius:12px; overflow:hidden; margin:8px 0 26px; }
 .gs-csx-h { display:flex; align-items:center; gap:10px; background:#F3F6FA; border-bottom:1px solid #E3EAF3; padding:10px 22px; font-size:12px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:#22324A; }
 .gs-csx-tag { background:#22324A; color:#fff; border-radius:10px; padding:2px 9px; font-size:10.5px; letter-spacing:.08em; }
