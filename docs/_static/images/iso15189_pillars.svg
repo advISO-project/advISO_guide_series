@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="Lato, 'Helvetica Neue', Arial, sans-serif">
+<title>ISO 15189 as a temple: risk management is the foundation, four pillars hold up accreditable services, and the glossary spans them all</title>
+<rect width="1000" height="560" fill="#fff"/>
+<polygon points="500,18 960,150 40,150" fill="#22324A"/>
+<text x="500" y="128" font-size="22" font-weight="bold" fill="#fff" text-anchor="middle">Accreditable bioinformatics services</text>
+<rect x="56" y="150" width="888" height="44" fill="#F9F2FF" stroke="#C592EA" stroke-width="1.5"/>
+<text x="500" y="178" font-size="17" font-weight="bold" fill="#774E94" text-anchor="middle">Glossary of Terms: a shared language across every pillar</text>
+<rect x="76" y="204" width="206" height="16" rx="3" fill="#65C27C"/>
+<rect x="86" y="220" width="186" height="214" fill="#FFFFFF" stroke="#D9DCE1"/>
+<line x1="94.0" y1="222" x2="94.0" y2="432" stroke="#EEF0F3" stroke-width="2"/>
+<line x1="264.0" y1="222" x2="264.0" y2="432" stroke="#EEF0F3" stroke-width="2"/>
+<rect x="76" y="434" width="206" height="16" rx="3" fill="#65C27C"/>
+<text x="179.0" y="252" font-size="17" font-weight="bold" fill="#14171C" text-anchor="middle">Process</text>
+<text x="179.0" y="273" font-size="17" font-weight="bold" fill="#14171C" text-anchor="middle">documentation</text>
+<text x="179.0" y="302" font-size="13" font-weight="normal" fill="#404040" text-anchor="middle">Every step is written</text>
+<text x="179.0" y="320" font-size="13" font-weight="normal" fill="#404040" text-anchor="middle">down, version controlled</text>
+<text x="179.0" y="338" font-size="13" font-weight="normal" fill="#404040" text-anchor="middle">and followed as written.</text>
+<text x="179.0" y="420" font-size="13.5" font-weight="bold" fill="#26753E" text-anchor="middle">SOP Writing Guide</text>
+<rect x="298" y="204" width="206" height="16" rx="3" fill="#F4877F"/>
+<rect x="308" y="220" width="186" height="214" fill="#FFFFFF" stroke="#D9DCE1"/>
+<line x1="316.0" y1="222" x2="316.0" y2="432" stroke="#EEF0F3" stroke-width="2"/>
+<line x1="486.0" y1="222" x2="486.0" y2="432" stroke="#EEF0F3" stroke-width="2"/>
+<rect x="298" y="434" width="206" height="16" rx="3" fill="#F4877F"/>
+<text x="401.0" y="252" font-size="17" font-weight="bold" fill="#14171C" text-anchor="middle">Training and</text>
+<text x="401.0" y="273" font-size="17" font-weight="bold" fill="#14171C" text-anchor="middle">competency</text>
+<text x="401.0" y="302" font-size="13" font-weight="normal" fill="#404040" text-anchor="middle">Staff are trained and</text>
+<text x="401.0" y="320" font-size="13" font-weight="normal" fill="#404040" text-anchor="middle">assessed before working</text>
+<text x="401.0" y="338" font-size="13" font-weight="normal" fill="#404040" text-anchor="middle">alone, and reassessed</text>
+<text x="401.0" y="356" font-size="13" font-weight="normal" fill="#404040" text-anchor="middle">regularly.</text>
+<text x="401.0" y="420" font-size="13.5" font-weight="bold" fill="#9A4541" text-anchor="middle">Competency Guide</text>
+<rect x="520" y="204" width="206" height="16" rx="3" fill="#6EADFE"/>
+<rect x="530" y="220" width="186" height="214" fill="#FFFFFF" stroke="#D9DCE1"/>
+<line x1="538.0" y1="222" x2="538.0" y2="432" stroke="#EEF0F3" stroke-width="2"/>
+<line x1="708.0" y1="222" x2="708.0" y2="432" stroke="#EEF0F3" stroke-width="2"/>
+<rect x="520" y="434" width="206" height="16" rx="3" fill="#6EADFE"/>
+<text x="623.0" y="252" font-size="17" font-weight="bold" fill="#14171C" text-anchor="middle">Validation and</text>
+<text x="623.0" y="273" font-size="17" font-weight="bold" fill="#14171C" text-anchor="middle">verification</text>
+<text x="623.0" y="302" font-size="13" font-weight="normal" fill="#404040" text-anchor="middle">Methods are shown to be</text>
+<text x="623.0" y="320" font-size="13" font-weight="normal" fill="#404040" text-anchor="middle">fit for purpose before use,</text>
+<text x="623.0" y="338" font-size="13" font-weight="normal" fill="#404040" text-anchor="middle">and their continued fitness</text>
+<text x="623.0" y="356" font-size="13" font-weight="normal" fill="#404040" text-anchor="middle">is monitored.</text>
+<text x="623.0" y="420" font-size="13.5" font-weight="bold" fill="#3164A3" text-anchor="middle">Validation Guide</text>
+<rect x="742" y="204" width="206" height="16" rx="3" fill="#D7A035"/>
+<rect x="752" y="220" width="186" height="214" fill="#FFFFFF" stroke="#D9DCE1"/>
+<line x1="760.0" y1="222" x2="760.0" y2="432" stroke="#EEF0F3" stroke-width="2"/>
+<line x1="930.0" y1="222" x2="930.0" y2="432" stroke="#EEF0F3" stroke-width="2"/>
+<rect x="742" y="434" width="206" height="16" rx="3" fill="#D7A035"/>
+<text x="845.0" y="252" font-size="17" font-weight="bold" fill="#14171C" text-anchor="middle">Audit</text>
+<text x="845.0" y="281" font-size="13" font-weight="normal" fill="#404040" text-anchor="middle">Regular checks confirm</text>
+<text x="845.0" y="299" font-size="13" font-weight="normal" fill="#404040" text-anchor="middle">that what is written down</text>
+<text x="845.0" y="317" font-size="13" font-weight="normal" fill="#404040" text-anchor="middle">is what happens.</text>
+<text x="845.0" y="420" font-size="13.5" font-weight="bold" fill="#855A00" text-anchor="middle">Audit Guide</text>
+<rect x="48" y="450" width="904" height="46" fill="#3A4B66"/>
+<text x="500" y="479" font-size="17" fill="#D6DEE9" text-anchor="middle"><tspan font-weight="bold" fill="#fff">Risk management</tspan> underpins every pillar</text>
+<rect x="28" y="496" width="944" height="20" rx="4" fill="#22324A"/>
+<rect x="28.0" y="528" width="157.3" height="6" fill="#65C27C"/>
+<rect x="185.3" y="528" width="157.3" height="6" fill="#D7A035"/>
+<rect x="342.7" y="528" width="157.3" height="6" fill="#F4877F"/>
+<rect x="500.0" y="528" width="157.3" height="6" fill="#6EADFE"/>
+<rect x="657.3" y="528" width="157.3" height="6" fill="#C592EA"/>
+<rect x="814.7" y="528" width="157.3" height="6" fill="#00C3CC"/>
+</svg>

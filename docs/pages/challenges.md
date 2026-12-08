@@ -1,8 +1,52 @@
-# Why bioinformatics is different
+# Mind the bioinformatics gap
 
-Bioinformatics is a relatively new part of the medical laboratory. It is a digital discipline rather than a laboratory one, and that creates real problems when it has to fit into ISO 15189 or ISO/IEC 17025 processes designed from a laboratory perspective.
+## Every genomic result passes through a pipeline
 
-We have identified six challenges holding back bioinformatics in accredited laboratories. Hover over a challenge to see how it connects, then read about each one below.
+Genomics is now part of everyday clinical and public health practice. Sequencing supports diagnostics, guides personalised treatment decisions, enables the early detection of disease and informs public health surveillance. These are very different applications, but in every one a bioinformatics pipeline sits between the raw sequencing data and the result that a clinical or public health team acts on.
+
+```{raw} html
+<div class="gs-flow">
+  <div><b>Sample</b><span>Patient or isolate</span></div>
+  <i></i>
+  <div><b>Sequencing</b><span>Raw reads</span></div>
+  <i></i>
+  <div class="gs-flow-hi"><b>Bioinformatics pipeline</b><span>Raw data to reportable result</span></div>
+  <i></i>
+  <div><b>Report</b><span>Clinical or public health result</span></div>
+  <i></i>
+  <div><b>Action</b><span>Clinicians, epidemiologists, policymakers</span></div>
+</div>
+```
+
+That makes the pipeline part of the examination process, and so within the scope of [ISO 15189](https://www.iso.org/standard/76677.html), the internationally recognised standard that sets the requirements for competence, method validation and quality management in medical laboratories.
+
+## Why there is a gap
+
+```{raw} html
+<div class="gs-gap3">
+  <div><span class="gs-gap-n">1</span><b>Written for the wet laboratory</b><span>ISO 15189 has no explicit requirements for software or computational pipelines, so each laboratory has to interpret broad clauses for itself.</span></div>
+  <div><span class="gs-gap-n">2</span><b>Software written for research</b><span>Most bioinformatics software is written for research, not with accreditation in mind.</span></div>
+  <div><span class="gs-gap-n">3</span><b>A bolt-on to the laboratory</b><span>Genomics and bioinformatics have often been added to existing wet laboratory services, rather than designed into the quality system from the start.</span></div>
+</div>
+```
+
+## How bioinformatics differs, pillar by pillar
+
+None of this means the standard does not apply to bioinformatics. It means its requirements need translating. Here is where each of the four pillars needs it most.
+
+```{raw} html
+<div class="gs-ptab">
+  <div class="gs-pr gs-pr-h"><div class="gs-pr-p">Pillar</div><div class="gs-pr-w">Wet laboratory</div><div class="gs-pr-b">Bioinformatics</div></div>
+  <div class="gs-pr" style="--b:#65C27C;--d:#26753E;--t:#EDF9EF"><div class="gs-pr-p"><b>Process documentation</b><a href="https://adviso-sop-guide.readthedocs.io/">SOP Writing Guide &rarr;</a></div><div class="gs-pr-w">A linear process, followed end to end.</div><div class="gs-pr-b">Iterative and code-based, with software versions and dependencies to control.</div></div>
+  <div class="gs-pr" style="--b:#F4877F;--d:#9A4541;--t:#FFF1EF"><div class="gs-pr-p"><b>Training and competency</b><a href="https://adviso-competency-guide.readthedocs.io/">Competency Guide &rarr;</a></div><div class="gs-pr-w">Typically assessed by direct observation of practice (DOP).</div><div class="gs-pr-b">Work is code-based, so there is little process to observe directly.</div></div>
+  <div class="gs-pr" style="--b:#6EADFE;--d:#3164A3;--t:#EDF6FF"><div class="gs-pr-p"><b>Validation and verification</b><a href="https://adviso-validation-guide.readthedocs.io/">Validation Guide &rarr;</a></div><div class="gs-pr-w">Kits and instruments are verified against reference samples.</div><div class="gs-pr-b">"Validation" means something different to software engineers, and pipelines change often, so verification is constant.</div></div>
+  <div class="gs-pr" style="--b:#D7A035;--d:#855A00;--t:#FCF4E8"><div class="gs-pr-p"><b>Audit</b><a href="https://adviso-audit-guide.readthedocs.io/">Audit Guide &rarr;</a></div><div class="gs-pr-w">Typically one SOP is audited at a time.</div><div class="gs-pr-b">One pipeline run spans several SOPs at once.</div></div>
+</div>
+```
+
+## Six challenges in practice
+
+We have identified six challenges that hold back bioinformatics in accredited services. Hover over a challenge to see how it connects.
 
 ```{raw} html
 <style>
@@ -85,7 +129,7 @@ We have identified six challenges holding back bioinformatics in accredited labo
 </script>
 ```
 
-## The six challenges, and where the series answers them
+### Where the series answers them
 
 ```{raw} html
 <div class="gs-chs">

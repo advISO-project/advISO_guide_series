@@ -1,8 +1,35 @@
 # About advISO
 
-advISO, "bioinformatics accreditation in a box", provides practical tools and training resources to help medical laboratories achieve ISO 15189 and ISO/IEC 17025 accreditation for bioinformatics, with a particular focus on laboratories in low- and middle-income countries.
+advISO, "bioinformatics accreditation in a box", helps laboratories anywhere achieve ISO 15189 accreditation for bioinformatics. It develops open, modular resources and training, with a particular focus on laboratories in low- and middle-income countries. The resources are free, and can be used on their own or as part of a laboratory's wider accreditation journey.
 
-Its resources form a modular framework. They are freely available, and can be used independently or as part of a laboratory's wider accreditation journey. This guide series is one part of that framework.
+## Why accreditation matters
+
+```{raw} html
+<div class="gs-why">
+  <div><small>Why it matters</small><ul>
+    <li>Independent assurance that results are reliable</li>
+    <li>Harmonised practice, so laboratories can share data and run multi-centre pathways</li>
+    <li>A bridge between research and the clinic, for example moving pipelines from R&amp;D into an NHS service</li>
+    <li>Required or expected by regulators, commissioners and trial sponsors</li></ul></div>
+  <div class="gs-why-gap"><small>The equity gap</small><ul>
+    <li>Accreditation takes money, time and specialist quality expertise</li>
+    <li>Well-resourced laboratories can buy in consultancy; many in low- and middle-income countries cannot</li>
+    <li>Without it, laboratories risk exclusion from clinical trials, and slower outbreak response</li></ul>
+    <p>That equity gap is a big part of why advISO exists.</p></div>
+</div>
+```
+
+## Our approach
+
+```{raw} html
+<div class="gs-ltl">
+  <div><span class="gs-ltl-n">1</span><b>Learn</b><span>from Public Health Wales's experience of achieving accreditation with limited resources.</span></div>
+  <div><span class="gs-ltl-n">2</span><b>Translate</b><span>that experience into modular, open resources and tools that any laboratory can use, wherever it is on its accreditation journey.</span></div>
+  <div><span class="gs-ltl-n">3</span><b>Leapfrog</b><span>simplify accreditation and lower the barrier to entry.</span></div>
+</div>
+<div class="gs-years"><div><b>Years 1&ndash;2</b> Build the tools</div><div><b>Years 3&ndash;4</b> Pilot the tools with laboratories, and refine them from their feedback</div></div>
+<p class="gs-quote"><b>Not a consultancy.</b> advISO won't tell you what to do, but gives you what you need to build an ISO 15189-ready bioinformatics service yourself.</p>
+```
 
 ## Partners and funding
 

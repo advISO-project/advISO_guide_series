@@ -1,6 +1,6 @@
 # The guides
 
-The series has five guides, with a sixth on the way, listed here in the order a laboratory usually needs them. Each covers one part of accrediting a bioinformatics service, and all are built around the same {doc}`Pathogen Exemplar case study <case_study>`. They are free to use and adapt under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+The series has a guide for each pillar of ISO 15189, a glossary that runs across all four, and a sixth guide on the way. They are listed here in the order a laboratory usually needs them, and all are built around the same {doc}`Pathogen Exemplar case study <case_study>`. They are free to use and adapt under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ```{raw} html
 <div class="gs-toc">
@@ -22,6 +22,11 @@ The series has five guides, with a sixth on the way, listed here in the order a 
     <div><small>Who it is for</small><p>Anyone working across the wet laboratory and bioinformatics: scientists, bioinformaticians and quality staff who need to agree what a term means before they can apply it.</p></div>
     <div><small>What is inside</small><ul><li>Each term defined as the standard uses it in the laboratory, and translated for bioinformatics</li><li>Examples from the Pathogen Exemplar case study on both sides</li><li>Notes on common confusions between similar terms</li><li>Links to matching terms in published ontologies such as MeSH and NCIt</li><li>Downloads as PDF, Excel and CSV</li></ul></div>
   </div>
+  <div class="gs-gb-ex"><small>Same word, different meaning</small><div class="gs-sw">
+    <div><b>Training</b><span><i>ISO:</i> developing staff knowledge and skills</span><span><i>Bioinformatics:</i> also training a machine-learning model</span></div>
+    <div><b>Sample</b><span><i>ISO:</i> the physical specimen, such as blood or a swab</span><span><i>Bioinformatics:</i> the data derived from it, such as FASTQ or BAM files</span></div>
+    <div><b>Calibration</b><span><i>ISO:</i> adjusting an instrument against reference standards</span><span><i>Bioinformatics:</i> benchmarking algorithms against reference data</span></div>
+  </div></div>
   <a class="gs-gb-btn" href="https://adviso-glossary.readthedocs.io/">Open the glossary &rarr;</a>
 </div>
 ```
@@ -58,6 +63,7 @@ The series has five guides, with a sixth on the way, listed here in the order a 
     <div><small>Who it is for</small><p>Team leads, trainers and quality managers who need to show that bioinformatics staff are competent, when watching someone follow a procedure shows little about their skills.</p></div>
     <div><small>What is inside</small><ul><li>The competency requirements of ISO 15189 and ISO/IEC 17025, and the limits of direct observation</li><li>A bioinformatics skills framework: eight competency areas at four levels</li><li>Assessing competency with a portfolio of evidence</li><li>Mapping competencies to SOPs, so staff are authorised for each procedure</li><li>Using competency records to plan training and development</li><li>A competency record template, with a worked example</li></ul></div>
   </div>
+  <div class="gs-gb-ex"><small>Why direct observation falls short</small><p class="gs-gb-p">Direct observation of practice suits fixed, observable procedures. Most bioinformatics work is iterative, driven by diagnostic reasoning, open to several valid approaches and largely invisible to an observer, so observation risks assessing surface behaviour rather than genuine competence. It still works well for simple, routine tasks.</p></div>
   <a class="gs-gb-btn" href="https://adviso-competency-guide.readthedocs.io/">Open the guide &rarr;</a>
 </div>
 ```

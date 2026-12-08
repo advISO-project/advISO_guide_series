@@ -5,7 +5,7 @@
   <div class="gs-hero-in">
     <p class="gs-kicker">The advISO Guide Series</p>
     <p class="gs-h">Accreditation guidance written for bioinformatics</p>
-    <p class="gs-lead">Free, practical guides to bringing bioinformatics into <a href="https://www.iso.org/standard/76677.html">ISO 15189</a> and <a href="https://www.iso.org/standard/66912.html">ISO/IEC 17025</a> accreditation. Use one guide on its own, or follow the whole series as your laboratory works toward accreditation.</p>
+    <p class="gs-lead">Free, open guidance for each pillar of <a href="https://www.iso.org/standard/76677.html">ISO 15189</a> and <a href="https://www.iso.org/standard/66912.html">ISO/IEC 17025</a> accreditation, written for bioinformatics. Use one guide on its own, or the whole series, wherever your laboratory is on its accreditation journey.</p>
     <div class="gs-cta">
       <a class="gs-btn" href="pages/guides.html">Explore the guides</a>
       <a class="gs-btn gs-btn-ghost" href="pages/case_study.html">Meet Pathogen Exemplar</a>
@@ -23,35 +23,39 @@ This site is still under development. Please check back for updates, and feel fr
 
 ::::
 
-## Where are you on the journey?
+## Guidance for each pillar of ISO 15189
 
-Accrediting a bioinformatics service means answering the same questions an assessor asks of any laboratory. Each guide answers one of them. Start with the step you are on.
+ISO 15189 can be pictured as a temple. Risk management is the foundation, and four pillars stand on it: process documentation, training and competency, validation and verification, and audit. Together they hold up an accreditable service. The series gives guidance for each pillar, and a shared glossary that runs across all four.
 
-```{raw} html
-<div class="gs-journey">
-  <a class="gs-step" href="https://adviso-glossary.readthedocs.io/" style="--b:#C592EA;--d:#774E94;--t:#F9F2FF"><span class="gs-step-n">1</span><b>Speak the same language</b><span>Agree what the terms of the standard mean for pipelines, software and data.</span><em>Glossary of Terms &rarr;</em></a>
-  <a class="gs-step" href="https://adviso-sop-guide.readthedocs.io/" style="--b:#65C27C;--d:#26753E;--t:#EDF9EF"><span class="gs-step-n">2</span><b>Write down how you work</b><span>Turn each analysis and support process into an SOP that staff can follow.</span><em>SOP Writing Guide &rarr;</em></a>
-  <a class="gs-step" href="https://adviso-validation-guide.readthedocs.io/" style="--b:#6EADFE;--d:#3164A3;--t:#EDF6FF"><span class="gs-step-n">3</span><b>Show the pipeline works</b><span>Validate and verify the pipeline, with datasets built for the job.</span><em>Validation Guide &rarr;</em></a>
-  <a class="gs-step" href="https://adviso-competency-guide.readthedocs.io/" style="--b:#F4877F;--d:#9A4541;--t:#FFF1EF"><span class="gs-step-n">4</span><b>Show your staff are competent</b><span>Assess and record bioinformatics skills, and authorise staff for each SOP.</span><em>Competency Guide &rarr;</em></a>
-  <a class="gs-step" href="https://adviso-audit-guide.readthedocs.io/" style="--b:#D7A035;--d:#855A00;--t:#FCF4E8"><span class="gs-step-n">5</span><b>Check and improve</b><span>Audit bioinformatics as part of the quality management system.</span><em>Audit Guide &rarr;</em></a>
-</div>
-<a class="gs-under" href="pages/guides.html#good-coding-practice" style="--b:#00C3CC;--d:#00767D;--t:#E8F9FA"><span class="gs-under-tag">Coming soon</span><b>Underpinning every step: Good Coding Practice</b><span>Writing and maintaining bioinformatics code that an accredited service can rely on.</span></a>
+```{figure} _static/images/iso15189_pillars.svg
+:width: 100%
+:alt: ISO 15189 pictured as a temple. Risk management is the foundation. Four pillars stand on it: process documentation (SOP Writing Guide), training and competency (Competency Guide), validation and verification (Validation Guide) and audit (Audit Guide). The Glossary of Terms spans all four, and together they hold up accreditable bioinformatics services.
+
+ISO 15189 as a temple. Risk management is the foundation, four pillars hold up an accreditable service, and the Glossary of Terms gives every pillar a shared language. Each pillar has its own guide in the series.
 ```
 
-## Why a separate series for bioinformatics?
+```{raw} html
+<div class="gs-chips gs-chips-pillars">
+  <a href="https://adviso-sop-guide.readthedocs.io/" style="--b:#65C27C;--d:#26753E;--t:#EDF9EF">SOP Writing Guide</a>
+  <a href="https://adviso-competency-guide.readthedocs.io/" style="--b:#F4877F;--d:#9A4541;--t:#FFF1EF">Competency Guide</a>
+  <a href="https://adviso-validation-guide.readthedocs.io/" style="--b:#6EADFE;--d:#3164A3;--t:#EDF6FF">Validation Guide</a>
+  <a href="https://adviso-audit-guide.readthedocs.io/" style="--b:#D7A035;--d:#855A00;--t:#FCF4E8">Audit Guide</a>
+  <a href="https://adviso-glossary.readthedocs.io/" style="--b:#C592EA;--d:#774E94;--t:#F9F2FF">Glossary of Terms</a>
+</div>
+<a class="gs-under" href="pages/guides.html#good-coding-practice" style="--b:#00C3CC;--d:#00767D;--t:#E8F9FA"><span class="gs-under-tag">Coming soon</span><b>Good Coding Practice</b><span>Writing and maintaining the bioinformatics code that every pillar relies on.</span></a>
+```
 
-The ISO standards were written for the wet laboratory, where terms describe instruments, reagents and specimens. Bioinformatics works with pipelines, data and software, and a digital discipline does not fit neatly into processes designed for a laboratory. We have identified six challenges that hold bioinformatics back in accredited laboratories, and built the series to answer them.
+## Mind the bioinformatics gap
+
+Every genomic result passes through a bioinformatics pipeline, so the pipeline falls within the scope of ISO 15189. But the standard and bioinformatics practice do not quite meet.
 
 ```{raw} html
-<div class="gs-chips">
-  <a href="pages/challenges.html#language-and-processes" style="--b:#C592EA;--d:#774E94;--t:#F9F2FF">Language and processes</a>
-  <a href="pages/challenges.html#competency-and-training" style="--b:#F4877F;--d:#9A4541;--t:#FFF1EF">Competency and training</a>
-  <a href="pages/challenges.html#validation-and-verification" style="--b:#6EADFE;--d:#3164A3;--t:#EDF6FF">Validation and verification</a>
-  <a href="pages/challenges.html#auditing-and-assessment" style="--b:#D7A035;--d:#855A00;--t:#FCF4E8">Auditing and assessment</a>
-  <a href="pages/challenges.html#fixing-and-updating" style="--b:#65C27C;--d:#26753E;--t:#EDF9EF">Fixing and updating</a>
-  <a href="pages/challenges.html#pace-of-innovation" style="--b:#00C3CC;--d:#00767D;--t:#E8F9FA">Pace of innovation</a>
+<div class="gs-gap3">
+  <div><span class="gs-gap-n">1</span><b>Written for the wet laboratory</b><span>ISO 15189 has no explicit requirements for software or computational pipelines, so each laboratory has to interpret broad clauses for itself.</span></div>
+  <div><span class="gs-gap-n">2</span><b>Software written for research</b><span>Most bioinformatics software is written for research, not with accreditation in mind.</span></div>
+  <div><span class="gs-gap-n">3</span><b>A bolt-on to the laboratory</b><span>Genomics and bioinformatics have often been added to existing wet laboratory services, rather than designed into the quality system.</span></div>
 </div>
-<p class="gs-more"><a href="pages/challenges.html">Read about the six challenges &rarr;</a></p>
+<p class="gs-more"><a href="pages/challenges.html">See where the gap opens up, pillar by pillar &rarr;</a></p>
 ```
 
 ## One laboratory, followed through every guide
@@ -61,6 +65,16 @@ The ISO standards were written for the wet laboratory, where terms describe inst
   <img src="_static/images/exemplar_logo.svg" alt="Pathogen Exemplar: an advISO case study">
   <span><b>The Pathogen Exemplar case study</b>Every guide uses the same fictional laboratory and its whole-genome sequencing service. Its SOPs, staff records and terms appear throughout, so you can follow one service from guide to guide.<em>Explore the case study &rarr;</em></span>
 </a>
+```
+
+## More than guides
+
+```{raw} html
+<div class="gs-res2">
+  <a href="pages/resources.html#validation-tools"><b>Validation tools</b><span>Build and run your own validation: compare pipeline outputs against a reference, and simulate reads where the correct answer is known by design.</span><em>See the tools &rarr;</em></a>
+  <a href="pages/resources.html#validation-datasets"><b>Validation datasets</b><span>Curated truth sets for pathogens, starting with malaria, with tuberculosis and HIV to follow.</span><em>See the datasets &rarr;</em></a>
+</div>
+<p class="gs-quote"><b>Not a consultancy.</b> advISO won't tell you what to do, but gives you what you need to build an ISO 15189-ready bioinformatics service yourself.</p>
 ```
 
 ## Built by
@@ -105,6 +119,7 @@ Home <self>
 pages/guides
 pages/challenges
 pages/case_study
+pages/resources
 pages/about
 pages/people
 ```
