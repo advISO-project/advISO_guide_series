@@ -1,14 +1,39 @@
-# The Pathogen Exemplar case study
+# The Pathogen Exemplar worked example
 
 ```{raw} html
-<div class="gs-cs">
-  <img src="../_static/images/exemplar_logo.svg" alt="Pathogen Exemplar: an advISO case study" class="gs-cs-logo">
-  <p>A few years ago, a pathogen known as Pathogen Exemplar began causing outbreaks of serious infection across the region. Strains resistant to the first-line treatment soon began to spread, and existing resistance testing took weeks. The regional laboratory was asked to set up <b>Exemplar sequencing</b>, a whole-genome sequencing service that predicts resistance within days and assigns each sample to a lineage.</p>
-  <p class="gs-cs-note">Pathogen Exemplar and the Exemplar sequencing service are not real, but the procedures are loosely based on real procedures used within ISO-accredited laboratories.</p>
+<div class="gs-csx">
+  <div class="gs-csx-h"><span class="gs-csx-tag">Worked example</span><span>One laboratory, followed through every guide</span></div>
+  <div class="gs-csx-top">
+    <img src="../_static/images/exemplar_logo.svg" alt="Pathogen Exemplar: an advISO worked example" class="gs-csx-logo">
+    <p class="gs-csx-lead">A fictional pathogen, and the whole-genome sequencing service a regional laboratory sets up to track its drug-resistant strains.</p>
+  </div>
+  <div class="gs-csx-story">
+    <p>A few years ago, a pathogen known as Pathogen Exemplar began causing outbreaks of serious infection across the region. Treatment with Drug A brought the early outbreaks under control, but strains resistant to it soon began to spread, and some lineages were linked to clusters of cases that were hard to treat.</p>
+    <p>Existing resistance testing took weeks, which was too slow to guide treatment or to track outbreaks as they unfolded. The regional laboratory was therefore asked to set up <b>Exemplar sequencing</b>, a new whole-genome sequencing service. It predicts resistance within days and assigns each sample to a lineage, so outbreaks can be followed in near real time.</p>
+    <p>The laboratory is accredited to <a href="https://www.iso.org/standard/76677.html" target="_blank" rel="noopener">ISO 15189</a>, and the new service is to be brought within its scope of accreditation. The advISO guides follow that work, pillar by pillar.</p>
+  </div>
+  <dl class="gs-facts">
+    <div><dt>The test</dt><dd>Whole-genome sequencing for resistance prediction and lineage assignment</dd></div>
+    <div><dt>Platform</dt><dd>Illumina MiSeq i100</dd></div>
+    <div><dt>Laboratory</dt><dd>Clinical pathogen genomics, accredited to ISO 15189</dd></div>
+    <div><dt>Teams</dt><dd>Sample reception, wet laboratory, bioinformatics, clinical scientists</dd></div>
+    <div><dt>Sample journey</dt><dd>Ten steps, from request to report</dd></div>
+    <div><dt>In the guides</dt><dd>Worked examples in every guide in the series</dd></div>
+  </dl>
+  <p class="gs-csx-note"><span class="gs-csx-fic">Fictional</span>Pathogen Exemplar and the Exemplar sequencing service are not real, but the procedures are loosely based on real procedures used within ISO-accredited laboratories.</p>
 </div>
 ```
 
-Every guide in the series uses this one laboratory as its worked example. Because the same teams, steps and documents appear throughout, you can follow a single service from writing its SOPs to assessing the people who carry them out.
+## The test at a glance
+
+A clinician requests Exemplar sequencing to help decide how to treat a patient. The laboratory sequences the pathogen's genome on the Illumina MiSeq i100 platform, and a bioinformatics pipeline turns the raw reads into a consensus sequence, assigns a lineage and predicts resistance. The results are interpreted, authorised and returned to the requesting clinician as a clinical report.
+
+```{figure} ../_static/images/exemplar_overview.svg
+:width: 100%
+:alt: The Exemplar sequencing test in five stages - request from the clinician; sample receipt by sample reception; sequencing in the wet laboratory; analysis by bioinformatics; interpretation and reporting by the clinical scientists.
+
+The Exemplar sequencing test in five stages, from the clinician's request to the clinical report.
+```
 
 ## One sample, four teams
 
@@ -23,6 +48,8 @@ A single sample passes through ten steps on its way from the clinician's request
 </div>
 ```
 
+Their work is split into ten steps, numbered EX-01 to EX-10. Each change of column in the diagram is a handoff from one team to another, and each handoff is a point where one team relies on another's work.
+
 ```{figure} ../_static/images/exemplar_sample_journey.svg
 :width: 100%
 :alt: Swimlane diagram of the ten Exemplar sequencing steps across sample reception, the wet laboratory, bioinformatics and clinical scientists
@@ -31,6 +58,8 @@ The Exemplar sequencing sample journey. Each step is coloured by the team that o
 ```
 
 ## Where it appears in each guide
+
+Each guide uses the same laboratory to show its pillar in practice.
 
 ```{raw} html
 <div class="gs-where">

@@ -62,8 +62,8 @@ Every genomic result passes through a bioinformatics pipeline, so the pipeline f
 
 ```{raw} html
 <a class="gs-cs-teaser" href="pages/case_study.html">
-  <img src="_static/images/exemplar_logo.svg" alt="Pathogen Exemplar: an advISO case study">
-  <span><b>The Pathogen Exemplar case study</b>Every guide uses the same fictional laboratory and its whole-genome sequencing service. Its SOPs, staff records and terms appear throughout, so you can follow one service from guide to guide.<em>Explore the case study &rarr;</em></span>
+  <img src="_static/images/exemplar_logo.svg" alt="Pathogen Exemplar: an advISO worked example">
+  <span><b>The Pathogen Exemplar worked example</b>Pathogen Exemplar is a fictional drug-resistant pathogen. Every guide follows the same regional laboratory as it sets up a whole-genome sequencing service to track it. The laboratory's SOPs, staff records and terms appear throughout, so you can follow one service from guide to guide.<em>Explore the worked example &rarr;</em></span>
 </a>
 ```
 

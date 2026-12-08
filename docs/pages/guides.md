@@ -1,6 +1,6 @@
 # The guides
 
-The series has a guide for each pillar of ISO 15189, a glossary that runs across all four, and a sixth guide on the way. They are listed here in the order a laboratory usually needs them, and all are built around the same {doc}`Pathogen Exemplar case study <case_study>`. They are free to use and adapt under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+The series has a guide for each pillar of ISO 15189, a glossary that runs across all four, and a sixth guide on the way. They are listed here in the order a laboratory usually needs them, and all are built around the same {doc}`Pathogen Exemplar worked example <case_study>`. They are free to use and adapt under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ```{raw} html
 <div class="gs-toc">
@@ -20,7 +20,7 @@ The series has a guide for each pillar of ISO 15189, a glossary that runs across
   <p class="gs-gb-tag">A shared glossary of ISO 15189 terms, each with a laboratory definition, a bioinformatics translation and examples of use.</p>
   <div class="gs-gb-cols">
     <div><small>Who it is for</small><p>Anyone working across the wet laboratory and bioinformatics: scientists, bioinformaticians and quality staff who need to agree what a term means before they can apply it.</p></div>
-    <div><small>What is inside</small><ul><li>Each term defined as the standard uses it in the laboratory, and translated for bioinformatics</li><li>Examples from the Pathogen Exemplar case study on both sides</li><li>Notes on common confusions between similar terms</li><li>Links to matching terms in published ontologies such as MeSH and NCIt</li><li>Downloads as PDF, Excel and CSV</li></ul></div>
+    <div><small>What is inside</small><ul><li>Each term defined as the standard uses it in the laboratory, and translated for bioinformatics</li><li>Examples from Pathogen Exemplar on both sides</li><li>Notes on common confusions between similar terms</li><li>Links to matching terms in published ontologies such as MeSH and NCIt</li><li>Downloads as PDF, Excel and CSV</li></ul></div>
   </div>
   <div class="gs-gb-ex"><small>Same word, different meaning</small><div class="gs-sw">
     <div><b>Training</b><span><i>ISO:</i> developing staff knowledge and skills</span><span><i>Bioinformatics:</i> also training a machine-learning model</span></div>
@@ -49,7 +49,7 @@ The series has a guide for each pillar of ISO 15189, a glossary that runs across
   <p class="gs-gb-tag">Validating and verifying bioinformatics pipelines for use in an accredited service.</p>
   <div class="gs-gb-cols">
     <div><small>Who it is for</small><p>Bioinformaticians and quality staff responsible for showing that a pipeline is fit for its intended use, and that it stays that way after each change.</p></div>
-    <div><small>What is inside</small><ul><li>How validation and verification apply to pipelines, software and reference data</li><li>Building the datasets needed to validate a pipeline</li><li>Worked examples from the Pathogen Exemplar case study</li></ul></div>
+    <div><small>What is inside</small><ul><li>How validation and verification apply to pipelines, software and reference data</li><li>Building the datasets needed to validate a pipeline</li><li>Worked examples from Pathogen Exemplar</li></ul></div>
   </div>
   <a class="gs-gb-btn" href="https://adviso-validation-guide.readthedocs.io/">Open the guide &rarr;</a>
 </div>
@@ -74,7 +74,7 @@ The series has a guide for each pillar of ISO 15189, a glossary that runs across
   <p class="gs-gb-tag">Auditing bioinformatics as part of the quality management system.</p>
   <div class="gs-gb-cols">
     <div><small>Who it is for</small><p>Internal auditors, quality managers and bioinformaticians preparing for audits and assessments of a bioinformatics service.</p></div>
-    <div><small>What is inside</small><ul><li>What auditors look for in a bioinformatics service</li><li>Auditing the use of software and databases</li><li>Worked examples from the Pathogen Exemplar case study</li></ul></div>
+    <div><small>What is inside</small><ul><li>What auditors look for in a bioinformatics service</li><li>Auditing the use of software and databases</li><li>Worked examples from Pathogen Exemplar</li></ul></div>
   </div>
   <a class="gs-gb-btn" href="https://adviso-audit-guide.readthedocs.io/">Open the guide &rarr;</a>
 </div>

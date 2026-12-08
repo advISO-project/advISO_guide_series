@@ -42,7 +42,7 @@ a.gs-step:hover { background:var(--t); border-color:var(--b); }
 .gs-under b { color:#14171C; }
 .gs-under-tag { font-size:10.5px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:#fff; background:var(--d); border-radius:10px; padding:2px 8px; }
 
-/* ---- Home: challenge chips, case study teaser ---- */
+/* ---- Home: challenge chips, worked example teaser ---- */
 .gs-chips { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 6px; }
 .rst-content .gs-chips a { display:inline-flex; align-items:center; gap:8px; background:#fff; border:1px solid #E3E6EA; border-radius:18px; padding:6px 14px; font-size:14px; font-weight:600; color:#30353D !important; text-decoration:none !important; }
 .gs-chips a::before { content:""; width:9px; height:9px; border-radius:50%; background:var(--b); }
@@ -77,7 +77,7 @@ a.gs-gb-btn:hover { filter:brightness(.9); }
 .rst-content .gs-ch p { margin:0 0 6px; font-size:96%; }
 .rst-content .gs-ch a { font-weight:700; color:var(--d) !important; text-decoration:none; font-size:94%; }
 
-/* ---- Case study page ---- */
+/* ---- Worked example page ---- */
 .gs-cs { background:#F7F8FA; border-radius:12px; padding:22px 24px; margin:8px 0 18px; }
 .rst-content .gs-cs img.gs-cs-logo, .gs-cs-logo { display:block; width:340px; max-width:85%; height:auto; margin:0 0 14px; }
 .rst-content .gs-cs p { margin:0 0 10px; }
@@ -232,3 +232,20 @@ a.gs-pillar:hover { background-color:var(--t); }
 
 .rst-content .gs-chips a.gs-chip-soon { border-style:dashed; color:#6B7280 !important; }
 .gs-chip-soon small { font-weight:400; }
+
+/* ---- Worked example intro card (same pattern as the "In Exemplar sequencing" boxes in each guide) ---- */
+.gs-csx { background:#fff; border:1px solid #DCE5F0; border-radius:12px; overflow:hidden; margin:8px 0 26px; }
+.gs-csx-h { display:flex; align-items:center; gap:10px; background:#F3F6FA; border-bottom:1px solid #E3EAF3; padding:10px 22px; font-size:12px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:#22324A; }
+.gs-csx-tag { background:#22324A; color:#fff; border-radius:10px; padding:2px 9px; font-size:10.5px; letter-spacing:.08em; }
+.gs-csx-top { display:flex; align-items:center; gap:26px; padding:22px 24px 6px; }
+.rst-content .gs-csx img.gs-csx-logo, .gs-csx-logo { width:320px; flex:0 0 320px; height:auto; margin:0; }
+.rst-content p.gs-csx-lead { font-size:112%; line-height:1.5; color:#14171C; margin:0; padding-left:24px; border-left:1px solid #E3E6EA; }
+.gs-csx-story { padding:10px 24px 4px; }
+.rst-content .gs-csx-story p { margin:0 0 10px; }
+.gs-facts { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:6px 24px 16px !important; }
+.gs-facts > div { background:#F7F8FA; border-radius:8px; padding:10px 12px; }
+.rst-content .gs-facts dt { font-weight:700; font-size:11.5px; color:#2F5F8F; text-transform:uppercase; letter-spacing:.05em; margin:0 0 2px !important; padding:0 !important; background:none !important; border:0 !important; }
+.rst-content .gs-facts dd { margin:0 !important; font-size:93%; line-height:1.45; color:#30353D; }
+.rst-content p.gs-csx-note { display:flex; gap:10px; align-items:baseline; border-top:1px solid #EEF0F3; padding:12px 24px; margin:0; font-size:92%; color:#555D6A; }
+.gs-csx-fic { flex:none; font-size:10.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:#555D6A; border:1px solid #CDD2D9; border-radius:10px; padding:1px 8px; }
+@media (max-width:720px) { .gs-csx-top { flex-direction:column; align-items:flex-start; } .rst-content p.gs-csx-lead { border-left:0; padding-left:0; } .gs-facts { grid-template-columns:1fr 1fr; } }
