@@ -1,4 +1,6 @@
 # Configuration file for the Sphinx documentation builder.
+import os
+import sys
 from datetime import date
 
 #
@@ -19,14 +21,19 @@ under_development = True
 ## Guide subtitle that appears on the logo (e.g. "Validation Guide", "SOP Guide").
 guide_subtitle = 'Guide Series'
 
-## Sidebar background colour (hex).
-sidebar_color = '#1F3347'
+## Series sidebar colour, shared by every advISO guide (do not change).
+sidebar_color = '#22324A'
+
+## The series site has no guide colour of its own: it uses the light "ISO"
+## blue of the advISO wordmark, and the six guide colours in the stripe.
+guide_color = '#82B1E0'
+guide_color_deep = '#2F5F8F'
 
 ## GitHub repository URL.
 github_repo = 'https://github.com/advISO-project/advISO_guide_series'
 
 ## Path to the sidebar logo image.
-html_logo = '_static/adviso_guide_series_logo_transparent.png'
+html_logo = '_static/images/logo.png'
 
 
 # ============================================================================
@@ -37,6 +44,8 @@ project = guide_name
 
 exclude_patterns = [
     '_build',
+    '_scripts',
+    'source',
 ]
 
 # -- Extensions --------------------------------------------------------------
@@ -99,6 +108,16 @@ html_theme = 'sphinx_rtd_theme'
 html_static_path = ['_static']
 templates_path = ['_templates']
 
+# Footer: links, release date and no default "Built with Sphinx" line (the footer template adds its own)
+html_show_sphinx = False
+html_context = {
+    'guide_color': guide_color,
+    'guide_color_deep': guide_color_deep,
+    'github_repo': github_repo,
+    'github_branch': 'main',
+    'release_date_long': f"{date.today().day} {date.today():%B %Y}",
+}
+
 html_css_files = [
     'custom.css',
     'extra.css',
@@ -114,6 +133,12 @@ html_theme_options = {
 # -- EPUB output -------------------------------------------------------------
 
 epub_show_urls = 'footnote'
+
+# -- Build-time asset generation ---------------------------------------------
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '_scripts'))
+from generate_logo import generate_logo
+generate_logo(guide_subtitle, guide_color)
 
 # -- Custom config values ----------------------------------------------------
 

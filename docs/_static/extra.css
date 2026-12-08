@@ -11,11 +11,125 @@
     font-weight: bold;
 }
 
-/* Add clean directional arrows back via CSS */
-.rst-footer-buttons .btn-neutral.float-left::before {
-    content: "\2190 ";
+/* ---- Shared ---- */
+.rst-content .document > div > section > h1:first-child { }
+.gs-dot { width:10px; height:10px; border-radius:50%; background:var(--b); flex:0 0 10px; }
+
+/* ---- Home: hero ---- */
+body:has(.gs-hero) .rst-content h1:first-of-type { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+.gs-hero { background:#22324A; border-radius:14px; overflow:hidden; margin:0 0 20px; color:#fff; }
+.gs-hero-in { padding:34px 34px 28px; background: radial-gradient(circle at 95% 0%, rgba(130,177,224,.22), transparent 55%); }
+.rst-content p.gs-kicker { font-size:14px; font-weight:700; letter-spacing:.04em; color:#82B1E0; margin:0 0 8px; }
+.rst-content p.gs-h { font-family:"Roboto Slab", Georgia, serif; font-size:32px; line-height:1.2; font-weight:700; color:#fff; margin:0 0 14px; max-width:620px; }
+.rst-content p.gs-lead { font-size:17px; line-height:1.6; color:#D6DEE9; margin:0 0 22px; max-width:640px; }
+.rst-content .gs-hero a { color:#fff; text-decoration:underline; text-decoration-color:rgba(255,255,255,.4); }
+.gs-cta { display:flex; gap:10px; flex-wrap:wrap; }
+.rst-content a.gs-btn { background:#fff; color:#22324A !important; font-weight:700; padding:10px 18px; border-radius:8px; text-decoration:none !important; }
+.rst-content a.gs-btn:hover { background:#E3ECF6; }
+.rst-content a.gs-btn-ghost { background:transparent; color:#fff !important; border:1px solid rgba(255,255,255,.45); }
+.rst-content a.gs-btn-ghost:hover { background:rgba(255,255,255,.1); }
+.gs-hero-stripe { display:flex; height:6px; } .gs-hero-stripe span { flex:1; }
+
+/* ---- Home: journey ---- */
+.gs-journey { display:grid; grid-template-columns:repeat(5, 1fr); gap:10px; margin:16px 0 10px; counter-reset:s; }
+.rst-content a.gs-step { position:relative; display:flex; flex-direction:column; gap:4px; background:#fff; border:1px solid #E3E6EA; border-top:4px solid var(--b); border-radius:10px; padding:12px 12px 12px; color:#404040 !important; text-decoration:none !important; }
+a.gs-step:hover { background:var(--t); border-color:var(--b); }
+.gs-step-n { display:inline-flex; width:24px; height:24px; border-radius:50%; background:var(--t); color:var(--d); font-weight:700; font-size:12.5px; align-items:center; justify-content:center; margin-bottom:4px; border:1px solid var(--b); }
+.gs-step b { color:#14171C; font-size:15px; line-height:1.3; }
+.gs-step > span:not(.gs-step-n) { font-size:13.5px; line-height:1.5; }
+.gs-step em { margin-top:auto; padding-top:8px; font-style:normal; font-weight:700; font-size:12.5px; color:var(--d); }
+.rst-content a.gs-under { display:flex; align-items:center; gap:12px; flex-wrap:wrap; border:1px dashed var(--b); background:var(--t); border-radius:10px; padding:10px 14px; margin:0 0 8px; color:#404040 !important; text-decoration:none !important; font-size:14px; }
+.gs-under b { color:#14171C; }
+.gs-under-tag { font-size:10.5px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:#fff; background:var(--d); border-radius:10px; padding:2px 8px; }
+
+/* ---- Home: challenge chips, case study teaser ---- */
+.gs-chips { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 6px; }
+.rst-content .gs-chips a { display:inline-flex; align-items:center; gap:8px; background:#fff; border:1px solid #E3E6EA; border-radius:18px; padding:6px 14px; font-size:14px; font-weight:600; color:#30353D !important; text-decoration:none !important; }
+.gs-chips a::before { content:""; width:9px; height:9px; border-radius:50%; background:var(--b); }
+.rst-content .gs-chips a:hover { border-color:var(--b); background:var(--t); }
+.rst-content p.gs-more { font-weight:600; }
+.rst-content a.gs-cs-teaser { display:flex; gap:24px; align-items:center; background:#F7F8FA; border:1px solid #E8EAED; border-radius:12px; padding:20px 24px; color:#404040 !important; text-decoration:none !important; }
+a.gs-cs-teaser:hover { border-color:#82B1E0; }
+.rst-content .gs-cs-teaser img { width:250px; flex:0 0 250px; height:auto; margin:0; }
+.gs-cs-teaser b { display:block; color:#14171C; font-size:17px; margin-bottom:4px; }
+.gs-cs-teaser em { display:block; margin-top:8px; font-style:normal; font-weight:700; color:#2F5F8F; }
+
+/* ---- Guides page ---- */
+.gs-toc { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 8px; }
+.rst-content .gs-toc a { display:inline-flex; align-items:center; gap:8px; border:1px solid #E3E6EA; background:#fff; border-radius:18px; padding:5px 13px; font-size:14px; font-weight:600; color:#30353D !important; text-decoration:none !important; }
+.rst-content .gs-toc a:hover { border-color:var(--b); background:var(--t); }
+.gs-gb { border:1px solid #E3E6EA; border-left:5px solid var(--b); border-radius:10px; background:#fff; padding:16px 20px 18px; margin:6px 0 10px; }
+.rst-content p.gs-gb-tag { font-size:106%; color:#14171C; margin:0 0 14px; }
+.gs-gb-cols { display:grid; grid-template-columns:1fr 1.4fr; gap:22px; }
+.gs-gb-cols small { display:block; font-size:11.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--d); margin-bottom:4px; }
+.rst-content .gs-gb-cols p { font-size:95%; margin:0; }
+.rst-content .gs-gb-cols ul { margin:0 !important; padding-left:18px !important; }
+.rst-content .gs-gb-cols ul li { list-style:disc; font-size:95%; margin:0 0 4px; line-height:1.55; }
+.rst-content a.gs-gb-btn { display:inline-block; margin-top:14px; background:var(--d); color:#fff !important; font-weight:700; padding:8px 16px; border-radius:7px; text-decoration:none !important; }
+a.gs-gb-btn:hover { filter:brightness(.9); }
+.gs-gb-soon { display:inline-block; margin-top:14px; font-weight:700; color:var(--d); border:1px dashed var(--b); border-radius:7px; padding:7px 14px; }
+
+/* ---- Challenges page ---- */
+.gs-chs { display:flex; flex-direction:column; gap:10px; margin:12px 0 20px; }
+.gs-ch { display:flex; gap:14px; border:1px solid #E3E6EA; border-left:5px solid var(--b); border-radius:10px; background:#fff; padding:14px 18px; scroll-margin-top:20px; }
+.gs-ch-n { flex:0 0 30px; height:30px; border-radius:50%; background:var(--t); color:var(--d); border:1px solid var(--b); font-weight:700; display:flex; align-items:center; justify-content:center; }
+.gs-ch b { display:block; color:#14171C; font-size:106%; margin-bottom:2px; }
+.rst-content .gs-ch p { margin:0 0 6px; font-size:96%; }
+.rst-content .gs-ch a { font-weight:700; color:var(--d) !important; text-decoration:none; font-size:94%; }
+
+/* ---- Case study page ---- */
+.gs-cs { background:#F7F8FA; border-radius:12px; padding:22px 24px; margin:8px 0 18px; }
+.rst-content .gs-cs img.gs-cs-logo, .gs-cs-logo { display:block; width:340px; max-width:85%; height:auto; margin:0 0 14px; }
+.rst-content .gs-cs p { margin:0 0 10px; }
+.rst-content p.gs-cs-note { color:#555D6A; font-style:italic; font-size:95%; margin:0; }
+.gs-teams { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:12px 0 16px; }
+.gs-team { border:1px solid #E3E6EA; border-top:4px solid var(--c); border-radius:8px; padding:10px 14px; background:#fff; }
+.gs-team b { display:block; color:var(--c); margin-bottom:2px; }
+.gs-team span { color:#404040; font-size:95%; }
+.gs-where { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:12px 0 20px; }
+.rst-content a.gs-wh { display:block; border:1px solid #E3E6EA; border-left:5px solid var(--b); border-radius:10px; background:#fff; padding:12px 16px; color:#404040 !important; text-decoration:none !important; }
+a.gs-wh:hover { background:var(--t); }
+.gs-wh b { display:block; color:var(--d); margin-bottom:3px; }
+.gs-wh span { font-size:95%; line-height:1.55; }
+
+/* ---- About page ---- */
+.gs-use { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:12px 0 20px; }
+.gs-use > div { border:1px solid #E3E6EA; border-radius:10px; background:#fff; padding:14px 16px; }
+.gs-use b { display:block; color:#14171C; margin-bottom:4px; }
+.gs-use span { font-size:94%; line-height:1.55; color:#404040; }
+
+@media (max-width: 900px) { .gs-journey { grid-template-columns:1fr 1fr; } }
+@media (max-width: 720px) {
+  .gs-journey, .gs-gb-cols, .gs-teams, .gs-where, .gs-use { grid-template-columns:1fr; }
+  .rst-content a.gs-cs-teaser { flex-direction:column; align-items:flex-start; }
+  .rst-content p.gs-h { font-size:26px; }
 }
 
-.rst-footer-buttons .btn-neutral.float-right::after {
-    content: " \2192";
+/* Partners and funding */
+.aa-grp { display:flex; gap:16px; margin:8px 0 16px; }
+.aa-one { flex:1; } .aa-four { flex:4; }
+.aa-gl { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; color:#555D6A; margin-bottom:6px; }
+.aa-tiles { display:flex; gap:8px; }
+.rst-content a.aa-tile, a.aa-tile { flex:1; display:flex; align-items:center; justify-content:center; background:#fff; border:1px solid #E1E4E8; border-radius:8px; height:72px; padding:8px; }
+a.aa-tile:hover { border-color:#2F5F8F; }
+.rst-content .aa-tile img, .aa-tile img { max-height:52px; max-width:100%; object-fit:contain; margin:0; }
+.aa-fund { display:flex; gap:16px; align-items:center; background:#F3F5F7; border:1px solid #E1E4E8; border-radius:10px; padding:14px 18px; margin:0 0 24px; }
+.aa-fund-t { flex:1; font-size:14px; line-height:1.5; color:#404040; }
+.aa-fund-t b { color:#14171C; }
+.aa-ref { display:inline-block; font:600 11.5px SFMono-Regular, Menlo, Consolas, monospace; background:#fff; border:1px solid #D5DAE1; border-radius:4px; padding:1px 6px; margin-left:6px; color:#404040; }
+.aa-proj { display:block; color:#555D6A; font-style:italic; font-size:13.5px; margin-top:2px; }
+.rst-content a.aa-more, a.aa-more { white-space:nowrap; border:1px solid #2F5F8F; border-radius:6px; padding:7px 12px; font-weight:600; font-size:14px; color:#2F5F8F !important; text-decoration:none !important; }
+a.aa-more:hover { background:#2F5F8F; color:#fff !important; }
+
+/* Team page: plain cards */
+.rst-content .sd-card { border: 1px solid #E3E6EA !important; border-radius: 10px !important; box-shadow: none !important; }
+.rst-content .sd-card .sd-card-title { color: #14171C; font-size: 105%; }
+.rst-content .sd-card .sd-card-text { font-size: 93%; line-height: 1.55; color: #404040; text-align: left; }
+
+@media (max-width: 720px) {
+  .gs-guides { grid-template-columns: 1fr; }
+  .aa-grp { flex-wrap:wrap; } .aa-four { flex:1 1 100%; order:3; } .aa-one { flex:1 1 40%; }
+  .aa-fund { flex-direction:column; align-items:flex-start; }
 }
+
+.rst-content .sd-card .sd-card-title { text-align: left; }

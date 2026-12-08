@@ -1,14 +1,37 @@
-.wy-side-nav-search,
-.wy-nav-top {
-    background: #1F3347;
-}
+/* advISO series sidebar: shared navy. The series site uses all six guide colours as its accent. */
+.wy-nav-side { background: #1B2940; }
+.wy-side-nav-search, .wy-nav-top { background: #22324A; }
+.wy-side-nav-search { border-bottom: 0; position: relative; padding-bottom: 18px; }
+.wy-side-nav-search::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 4px;
+  background: linear-gradient(90deg, #65C27C 0 16.66%, #D7A035 16.66% 33.33%, #F4877F 33.33% 50%, #6EADFE 50% 66.66%, #C592EA 66.66% 83.33%, #00C3CC 83.33% 100%); }
+.wy-side-nav-search input[type=text] { border-color: transparent; }
+.wy-menu-vertical a { color: #C9D4E2; }
+.wy-menu-vertical a:hover { background: #2C3E59; color: #fff; }
+.wy-menu-vertical li.current { background: #26385A; }
+.wy-menu-vertical li.current > a, .wy-menu-vertical li.toctree-l1.current > a { background: #2C3E59; color: #fff; border: none; border-left: 3px solid #82B1E0; font-weight: 700; }
+.wy-menu-vertical li.toctree-l2 a, .wy-menu-vertical li.current li a { color: #AEBBCC; background: transparent; border: none; }
+.wy-menu-vertical li.toctree-l2 a:hover { background: #2C3E59; color: #fff; }
+.wy-menu-vertical li.current li.current > a { color: #fff; font-weight: 700; }
+.wy-menu-vertical button.toctree-expand { color: #7F8DA3; }
+.wy-menu-vertical p.caption { color: #82B1E0; }
 
-.guide-button {
-  border-radius: 12px;
-  box-shadow: 0 2px 6px rgba(0,0,0,.15);
-  transition: transform .15s, box-shadow .15s;
-}
-.guide-button:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 6px 14px rgba(0,0,0,.25);
-}
+/* Body text: a little more air */
+.rst-content p, .rst-content li { line-height: 1.7; }
+.rst-content h2 { margin-top: 44px; margin-bottom: 14px; }
+.rst-content hr { border: 0; margin: 12px 0; }
+
+/* Links in the page use the series blue */
+.rst-content a, .rst-content a:visited { color: #2F5F8F; }
+.rst-content a:hover { color: #14171C; }
+
+/* Quiet "under development" notice */
+.rst-content .admonition.attention { background:#F7F8FA; border:1px solid #E6E8EB; border-radius:10px; padding:12px 18px 4px; box-shadow:none; margin:4px 0 24px; }
+.rst-content .admonition.attention > .admonition-title { background:transparent; color:#555D6A; padding:0; margin:0 0 4px; font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:.06em; }
+.rst-content .admonition.attention > .admonition-title::before { display:none; }
+
+/* Figures: image and caption in one card */
+.rst-content figure { border: 1px solid #E1E4E8; border-radius: 10px; overflow: hidden; background: #fff; margin: 1.2em auto 1.6em !important; }
+.rst-content figure > a, .rst-content figure > img { display: block; padding: 14px 14px 10px; }
+.rst-content figure img { display: block; margin: 0 auto !important; }
+.rst-content figure figcaption { background: #F3F5F7; border-top: 1px solid #E1E4E8; padding: 9px 14px; margin: 0 !important; text-align: left; font-style: normal; font-size: 14px; line-height: 1.5; color: #555D6A; }
+.rst-content figure figcaption p, .rst-content figure figcaption .caption-text { margin: 0 !important; font-size: inherit; line-height: inherit; font-style: normal; }
