@@ -29,9 +29,14 @@ ISO 15189 can be pictured as a temple. Risk management is the foundation, and fo
 
 ```{figure} _static/images/iso15189_pillars.svg
 :width: 100%
+:figclass: gs-temple-fig
 :alt: ISO 15189 pictured as a temple. Risk management is the foundation. Four pillars stand on it: process documentation (SOP Writing Guide), training and competency (Competency Guide), validation and verification (Validation Guide) and audit (Audit Guide). The Glossary of Terms spans all four, and together they hold up accreditable bioinformatics services.
 
 ISO 15189 as a temple. Risk management is the foundation, four pillars hold up an accreditable service, and the Glossary of Terms gives every pillar a shared language. Each pillar has its own guide in the series.
+```
+
+```{raw} html
+<img class="gs-temple-small" src="_static/images/iso15189_pillars_small.svg" alt="ISO 15189 as a temple: risk management is the foundation, four pillars (process documentation, training and competency, validation and verification, and audit) hold up the roof, and the Glossary of Terms spans them all.">
 ```
 
 ```{raw} html

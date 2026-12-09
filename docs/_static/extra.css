@@ -249,3 +249,19 @@ a.gs-pillar:hover { background-color:var(--t); }
 .rst-content p.gs-csx-note { display:flex; gap:10px; align-items:baseline; border-top:1px solid #EEF0F3; padding:12px 24px; margin:0; font-size:92%; color:#555D6A; }
 .gs-csx-fic { flex:none; font-size:10.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:#555D6A; border:1px solid #CDD2D9; border-radius:10px; padding:1px 8px; }
 @media (max-width:720px) { .gs-csx-top { flex-direction:column; align-items:flex-start; } .rst-content p.gs-csx-lead { border-left:0; padding-left:0; } .gs-facts { grid-template-columns:1fr 1fr; } }
+
+/* ---- Phones ---- */
+.gs-temple-small { display:none; }
+@media (max-width:720px) {
+  /* The detailed temple is unreadable on a phone: show the simpler one instead */
+  .rst-content figure.gs-temple-fig { display:none; }
+  .rst-content img.gs-temple-small { display:block; width:100%; height:auto; margin:8px 0 14px; }
+  [role="navigation"][aria-label="Page navigation"] { display:none; }
+  .rst-content .gs-cs-teaser img { flex:none !important; width:220px !important; }
+  .rst-content .wy-table-responsive { overflow-x:auto !important; }
+  /* Pillar comparison: label each row, since the header row is hidden */
+  .gs-pr:not(.gs-pr-h) .gs-pr-w::before, .gs-pr:not(.gs-pr-h) .gs-pr-b::before { display:block; font-size:11px; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:#6B7280; margin-bottom:2px; }
+  .gs-pr:not(.gs-pr-h) .gs-pr-w::before { content:"Wet laboratory"; }
+  .gs-pr:not(.gs-pr-h) .gs-pr-b::before { content:"Bioinformatics"; }
+  .gs-hero-in { padding:26px 22px 22px; }
+}
